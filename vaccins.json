@@ -1,0 +1,920 @@
+[
+  {
+    "idEtude": "NCT02587221",
+    "titre": "Absolute Vaccine Efficacy (VE) of aQIV Versus Non-influenza Comparator Based on RT-PCR-confirmed Influenza Due to Any Strain Using Protocol Defined ILI Definition.",
+    "efficacite": 19.8,
+    "intervalleMin": -5.27,
+    "intervalleMax": 38.91,
+    "nomVaccin": "MF59-adjuvanted Quadrivalent Subunit Inactivated Egg-derived Influenza Vaccine (aQIV)",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Influenza"
+    ],
+    "description": "The primary efficacy endpoint was the time of first-occurrence of RT-PCR-confirmed influenza due to any strain of influenza regardless of antigenic match to the strains selected for the seasonal vaccine from Day 21 through 180 days after vaccination or end of the influenza season, whichever is longer, using protocol defined ILI definition. Absolute vaccine efficacy is VE=1-HR, where HR is the hazard ratio of aQIV vs non-influenza comparator estimated by the Cox proportional hazards model for the primary endpoint.",
+    "typeMesure": "PRIMARY",
+    "typeAnalyse": "Vaccine efficacy (VE)",
+    "niveauConfiance": "97.45",
+    "cibleEfficacite": "SYMPTOMES"
+  },
+  {
+    "idEtude": "NCT02587221",
+    "titre": "Absolute Vaccine Efficacy (VE) of aQIV Versus Non-influenza Comparator Based on RT-PCR-confirmed Influenza Due to Any Strain Using Modified CDC ILI Definition.",
+    "efficacite": 32.12,
+    "intervalleMin": 10.23,
+    "intervalleMax": 48.67,
+    "nomVaccin": "MF59-adjuvanted Quadrivalent Subunit Inactivated Egg-derived Influenza Vaccine (aQIV)",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Influenza"
+    ],
+    "description": "The secondary efficacy endpoint was the time of first-occurrence of RT-PCR-confirmed influenza due to any strain of influenza regardless of antigenic match to the strains selected for the seasonal vaccine from Day 21 through 180 days after vaccination or end of the influenza season, whichever is longer, using modified CDC ILI definition. Absolute vaccine efficacy is VE=1-HR, where HR is the hazard ratio of aQIV vs non-influenza comparator estimated by the Cox proportional hazards model for the secondary efficacy endpoint.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Vaccine efficacy (VE)",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "SYMPTOMES"
+  },
+  {
+    "idEtude": "NCT02587221",
+    "titre": "Absolute Vaccine Efficacy (VE) of aQIV Versus Non-influenza Comparator Based on Culture Confirmed Influenza Due to Any Strain of Influenza Antigenically Matched to the Strains Selected for the Seasonal Vaccine Using Protocol Defined ILI Definition.",
+    "efficacite": 49.94,
+    "intervalleMin": -24.03,
+    "intervalleMax": 79.79,
+    "nomVaccin": "MF59-adjuvanted Quadrivalent Subunit Inactivated Egg-derived Influenza Vaccine (aQIV)",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Influenza"
+    ],
+    "description": "The secondary efficacy endpoint was the time of first-occurrence of culture confirmed influenza due to any strain of influenza antigenically matched to the strains selected for the seasonal vaccine from Day 21 through 180 days after vaccination or end of the influenza season, whichever is longer, using protocol defined ILI definition. Absolute vaccine efficacy is VE=1-HR, where HR is the hazard ratio of aQIV vs non-influenza comparator estimated by the Cox proportional hazards model for the secondary endpoint.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Vaccine efficacy (VE)",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "SYMPTOMES"
+  },
+  {
+    "idEtude": "NCT02587221",
+    "titre": "Absolute Vaccine Efficacy (VE) of aQIV Versus Non-influenza Comparator Based on Culture Confirmed Influenza Due to Any Strain of Influenza Antigenically Matched to the Strains Selected for the Seasonal Vaccine Using Modified CDC ILI Definition.",
+    "efficacite": 61.5,
+    "intervalleMin": -7.98,
+    "intervalleMax": 86.28,
+    "nomVaccin": "MF59-adjuvanted Quadrivalent Subunit Inactivated Egg-derived Influenza Vaccine (aQIV)",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Influenza"
+    ],
+    "description": "The secondary efficacy endpoint was the time of first-occurrence of culture confirmed influenza due to any strain of influenza antigenically matched to the strains selected for the seasonal vaccine from Day 21 through 180 days after vaccination or end of the influenza season, whichever is longer, using modified CDC ILI definition. Absolute vaccine efficacy is VE=1-HR, where HR is the hazard ratio of aQIV vs non-influenza comparator estimated by the Cox proportional hazards model for the secondary endpoint.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Vaccine efficacy (VE)",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "SYMPTOMES"
+  },
+  {
+    "idEtude": "NCT02587221",
+    "titre": "Absolute Vaccine Efficacy (VE) of aQIV Versus Non-influenza Comparator Based on Culture Confirmed Influenza Due to Any Strain of Influenza Regardless of Antigenic Match Using Protocol Defined ILI Definition.",
+    "efficacite": 28.66,
+    "intervalleMin": 0.05,
+    "intervalleMax": 49.08,
+    "nomVaccin": "MF59-adjuvanted Quadrivalent Subunit Inactivated Egg-derived Influenza Vaccine (aQIV)",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Influenza"
+    ],
+    "description": "The secondary efficacy endpoint was the time of first-occurrence of culture confirmed influenza due to any strain of influenza regardless of antigenic match from Day 21 through 180 days after vaccination or end of the influenza season, whichever is longer, using protocol defined ILI definition. Absolute vaccine efficacy is VE=1-HR, where HR is the hazard ratio of aQIV vs non-influenza comparator estimated by the Cox proportional hazards model for the secondary endpoint.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Vaccine efficacy (VE)",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "SYMPTOMES"
+  },
+  {
+    "idEtude": "NCT02587221",
+    "titre": "Absolute Vaccine Efficacy (VE) of aQIV Versus Non-influenza Comparator Based on Culture Confirmed Influenza Due to Any Strain of Influenza Regardless of Antigenic Match Using Modified CDC ILI Definition.",
+    "efficacite": 33.47,
+    "intervalleMin": 2.56,
+    "intervalleMax": 54.57,
+    "nomVaccin": "MF59-adjuvanted Quadrivalent Subunit Inactivated Egg-derived Influenza Vaccine (aQIV)",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Influenza"
+    ],
+    "description": "The secondary efficacy endpoint was the time of first-occurrence of culture confirmed influenza due to any strain of influenza regardless of antigenic match from Day 21 through 180 days after vaccination or end of the influenza season, whichever is longer, using modified CDC ILI definition. Absolute vaccine efficacy is VE=1-HR, where HR is the hazard ratio of aQIV vs non-influenza comparator estimated by the Cox proportional hazards model for the secondary endpoint.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Vaccine efficacy (VE)",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "SYMPTOMES"
+  },
+  {
+    "idEtude": "NCT02587221",
+    "titre": "Absolute Vaccine Efficacy (VE) of aQIV Versus Non-influenza Comparator Based on Culture Confirmed Influenza Due to Any Strain of Influenza Antigenically Unmatched to the Strains Selected for the Seasonal Vaccine Using Protocol Defined ILI Definition.",
+    "efficacite": 23.79,
+    "intervalleMin": -9.69,
+    "intervalleMax": 47.05,
+    "nomVaccin": "MF59-adjuvanted Quadrivalent Subunit Inactivated Egg-derived Influenza Vaccine (aQIV)",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Influenza"
+    ],
+    "description": "The secondary efficacy endpoint was the time of first-occurrence of culture confirmed influenza due to any strain of influenza antigenically unmatched to the strains selected for the seasonal vaccine from Day 21 through 180 days after vaccination or end of the influenza season, whichever is longer, using protocol defined ILI definition. Absolute vaccine efficacy is VE=1-HR, where HR is the hazard ratio of aQIV vs non-influenza comparator estimated by the Cox proportional hazards model for the secondary endpoint.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Vaccine efficacy (VE)",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "SYMPTOMES"
+  },
+  {
+    "idEtude": "NCT02587221",
+    "titre": "Absolute Vaccine Efficacy (VE) of aQIV Versus Non-influenza Comparator Based on Culture Confirmed Influenza Due to Any Strain of Influenza Antigenically Unmatched to the Strains Selected for the Seasonal Vaccine Using Modified CDC ILI Definition.",
+    "efficacite": 26.11,
+    "intervalleMin": -11.71,
+    "intervalleMax": 51.13,
+    "nomVaccin": "MF59-adjuvanted Quadrivalent Subunit Inactivated Egg-derived Influenza Vaccine (aQIV)",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Influenza"
+    ],
+    "description": "The secondary efficacy endpoint was the time of first-occurrence of culture confirmed influenza due to any strain of influenza antigenically unmatched to the strains selected for the seasonal vaccine from Day 21 through 180 days after vaccination or end of the influenza season, whichever is longer, using modified CDC ILI definition. Absolute vaccine efficacy is VE=1-HR, where HR is the hazard ratio of aQIV vs non-influenza comparator estimated by the Cox proportional hazards model for the secondary endpoint.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Vaccine efficacy (VE)",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "SYMPTOMES"
+  },
+  {
+    "idEtude": "NCT02587221",
+    "titre": "Absolute Vaccine Efficacy (VE) of aQIV Versus Non-influenza Comparator Based on RT-PCR-confirmed Influenza Due to Any Strain Using WHO ILI Definition.",
+    "efficacite": 51.08,
+    "intervalleMin": 28.21,
+    "intervalleMax": 66.67,
+    "nomVaccin": "MF59-adjuvanted Quadrivalent Subunit Inactivated Egg-derived Influenza Vaccine (aQIV)",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Influenza"
+    ],
+    "description": "The post-hoc efficacy endpoint was the time of first-occurrence of RT-PCR-confirmed influenza due to any strain of influenza regardless of antigenic match to the strains selected for the seasonal vaccine from Day 21 through 180 days after vaccination or end of the influenza season, whichever is longer, using WHO ILI definition. Absolute vaccine efficacy is VE=1-HR, where HR is the hazard ratio of aQIV vs non-influenza comparator estimated by the Cox proportional hazards model for the post-hoc efficacy endpoint",
+    "typeMesure": "POST_HOC",
+    "typeAnalyse": "Vaccine efficacy (VE)",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "SYMPTOMES"
+  },
+  {
+    "idEtude": "NCT02587221",
+    "titre": "Absolute Vaccine Efficacy (VE) of aQIV Versus Non-influenza Comparator Based on Culture Confirmed Influenza Due to Any Strain of Influenza Antigenically Matched to the Strains Selected for the Seasonal Vaccine Using WHO ILI Definition.",
+    "efficacite": 74.96,
+    "intervalleMin": -17.93,
+    "intervalleMax": 94.68,
+    "nomVaccin": "MF59-adjuvanted Quadrivalent Subunit Inactivated Egg-derived Influenza Vaccine (aQIV)",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Influenza"
+    ],
+    "description": "The post-hoc efficacy endpoint was the time of first-occurrence of culture confirmed influenza due to any strain of influenza antigenically matched to the strains selected for the seasonal vaccine from Day 21 through 180 days after vaccination or end of the influenza season, whichever is longer, using WHO ILI definition. Absolute vaccine efficacy is VE=1-HR, where HR is the hazard ratio of aQIV vs non-influenza comparator estimated by the Cox proportional hazards model for the post-hoc endpoint.",
+    "typeMesure": "POST_HOC",
+    "typeAnalyse": "Vaccine efficacy (VE)",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "SYMPTOMES"
+  },
+  {
+    "idEtude": "NCT02587221",
+    "titre": "Absolute Vaccine Efficacy (VE) of aQIV Versus Non-influenza Comparator Based on Culture Confirmed Influenza Due to Any Strain of Influenza Regardless of Antigenic Match Using WHO ILI Definition",
+    "efficacite": 60.17,
+    "intervalleMin": 31.19,
+    "intervalleMax": 76.94,
+    "nomVaccin": "MF59-adjuvanted Quadrivalent Subunit Inactivated Egg-derived Influenza Vaccine (aQIV)",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Influenza"
+    ],
+    "description": "The post-hoc efficacy endpoint was the time of first-occurrence of culture confirmed influenza due to any strain of influenza regardless of antigenic match from Day 21 through 180 days after vaccination or end of the influenza season, whichever is longer, using WHO ILI definition. Absolute vaccine efficacy is VE=1-HR, where HR is the hazard ratio of aQIV vs non-influenza comparator estimated by the Cox proportional hazards model for the post-hoc endpoint.",
+    "typeMesure": "POST_HOC",
+    "typeAnalyse": "Vaccine efficacy (VE)",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "SYMPTOMES"
+  },
+  {
+    "idEtude": "NCT02587221",
+    "titre": "Absolute Vaccine Efficacy (VE) of aQIV Versus Non-influenza Comparator Based on Culture Confirmed Influenza Due to Any Strain of Influenza Antigenically Unmatched to the Strains Selected for the Seasonal Vaccine Using WHO ILI Definition.",
+    "efficacite": 57.02,
+    "intervalleMin": 22.73,
+    "intervalleMax": 76.09,
+    "nomVaccin": "MF59-adjuvanted Quadrivalent Subunit Inactivated Egg-derived Influenza Vaccine (aQIV)",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Influenza"
+    ],
+    "description": "The post-hoc efficacy endpoint was the time of first-occurrence of culture confirmed influenza due to any strain of influenza antigenically unmatched to the strains selected for the seasonal vaccine from Day 21 through 180 days after vaccination or end of the influenza season, whichever is longer, using WHO ILI definition. Absolute vaccine efficacy is VE=1-HR, where HR is the hazard ratio of aQIV vs non-influenza comparator estimated by the Cox proportional hazards model for the post-hoc endpoint.",
+    "typeMesure": "POST_HOC",
+    "typeAnalyse": "Vaccine efficacy (VE)",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "SYMPTOMES"
+  },
+  {
+    "idEtude": "NCT03165617",
+    "titre": "Primary Efficacy: First Occurrence of Either RT-PCR- or Culture-confirmed Influenza (Time-to-event Analyses) Due to Any Influenza Type A or B Strain Regardless of Antigenic Match to the Strains Selected for the Seasonal Vaccine in Subjects ≥2 to <18 Years",
+    "efficacite": 54.63,
+    "intervalleMin": 45.67,
+    "intervalleMax": 62.12,
+    "nomVaccin": "QIVc",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Influenza, Human"
+    ],
+    "description": "The primary efficacy endpoint was defined as the time from the last study vaccination to the onset of the first occurrence of either RT-PCR- or culture-confirmed influenza (time-to-event analyses) due to any influenza Type A or B strain regardless of antigenic match to the strains selected for the seasonal vaccine, that occurred more than 14 days after the last vaccination until the end of the influenza season.\n\nDataset Used: FAS-Efficacy = All subjects in the All Enrolled Set who received at least one dose of study vaccine and were evaluated for efficacy from 14 days after the last vaccination.\n\nThe success criterion used for this primary objective was as follows: The efficacy of the QIVc was demonstrated if the lower limit (LL) of the 2-sided 95% confidence interval (CI) for VE was above 20%.",
+    "typeMesure": "PRIMARY",
+    "typeAnalyse": "Absolute Efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "INDETERMINEE"
+  },
+  {
+    "idEtude": "NCT03165617",
+    "titre": "Secondary Efficacy #1: First Occurrence of Either RT-PCR- or Culture-confirmed Influenza Due to Any Influenza Type A or B Strain Regardless of Antigenic Match to the Strains Selected for the Seasonal Vaccine",
+    "efficacite": 54.63,
+    "intervalleMin": 45.67,
+    "intervalleMax": 62.12,
+    "nomVaccin": "QIVc",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Influenza, Human"
+    ],
+    "description": "The endpoint was defined as the time from the last study vaccination to the onset of the first occurrence of either RT-PCR- or culture-confirmed influenza due to any influenza Type A or B strain regardless of antigenic match to the strains selected for the seasonal vaccine, that occurred more than 14 days after the last vaccination until the end of the influenza season in subjects 2 to \\<18 years, 2 to \\<9 years, 4 to \\<18 years, and 9 to \\<18 years.\n\nDataset used: FAS Efficacy = All subjects in the All Enrolled Set who received at least one dose of study vaccine and were evaluated for efficacy from 14 days after the last vaccination.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Absolute Vaccine Efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "INDETERMINEE"
+  },
+  {
+    "idEtude": "NCT03165617",
+    "titre": "Secondary Efficacy #1: First Occurrence of Either RT-PCR- or Culture-confirmed Influenza Due to Any Influenza Type A or B Strain Regardless of Antigenic Match to the Strains Selected for the Seasonal Vaccine",
+    "efficacite": 50.51,
+    "intervalleMin": 38.43,
+    "intervalleMax": 60.22,
+    "nomVaccin": "QIVc",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Influenza, Human"
+    ],
+    "description": "The endpoint was defined as the time from the last study vaccination to the onset of the first occurrence of either RT-PCR- or culture-confirmed influenza due to any influenza Type A or B strain regardless of antigenic match to the strains selected for the seasonal vaccine, that occurred more than 14 days after the last vaccination until the end of the influenza season in subjects 2 to \\<18 years, 2 to \\<9 years, 4 to \\<18 years, and 9 to \\<18 years.\n\nDataset used: FAS Efficacy = All subjects in the All Enrolled Set who received at least one dose of study vaccine and were evaluated for efficacy from 14 days after the last vaccination.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Absolute Vaccine Efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "INDETERMINEE"
+  },
+  {
+    "idEtude": "NCT03165617",
+    "titre": "Secondary Efficacy #1: First Occurrence of Either RT-PCR- or Culture-confirmed Influenza Due to Any Influenza Type A or B Strain Regardless of Antigenic Match to the Strains Selected for the Seasonal Vaccine",
+    "efficacite": 53.33,
+    "intervalleMin": 43.38,
+    "intervalleMax": 61.54,
+    "nomVaccin": "QIVc",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Influenza, Human"
+    ],
+    "description": "The endpoint was defined as the time from the last study vaccination to the onset of the first occurrence of either RT-PCR- or culture-confirmed influenza due to any influenza Type A or B strain regardless of antigenic match to the strains selected for the seasonal vaccine, that occurred more than 14 days after the last vaccination until the end of the influenza season in subjects 2 to \\<18 years, 2 to \\<9 years, 4 to \\<18 years, and 9 to \\<18 years.\n\nDataset used: FAS Efficacy = All subjects in the All Enrolled Set who received at least one dose of study vaccine and were evaluated for efficacy from 14 days after the last vaccination.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Absolute Vaccine Efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "INDETERMINEE"
+  },
+  {
+    "idEtude": "NCT03165617",
+    "titre": "Secondary Efficacy #1: First Occurrence of Either RT-PCR- or Culture-confirmed Influenza Due to Any Influenza Type A or B Strain Regardless of Antigenic Match to the Strains Selected for the Seasonal Vaccine",
+    "efficacite": 61.85,
+    "intervalleMin": 47.37,
+    "intervalleMax": 72.34,
+    "nomVaccin": "QIVc",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Influenza, Human"
+    ],
+    "description": "The endpoint was defined as the time from the last study vaccination to the onset of the first occurrence of either RT-PCR- or culture-confirmed influenza due to any influenza Type A or B strain regardless of antigenic match to the strains selected for the seasonal vaccine, that occurred more than 14 days after the last vaccination until the end of the influenza season in subjects 2 to \\<18 years, 2 to \\<9 years, 4 to \\<18 years, and 9 to \\<18 years.\n\nDataset used: FAS Efficacy = All subjects in the All Enrolled Set who received at least one dose of study vaccine and were evaluated for efficacy from 14 days after the last vaccination.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Absolute Vaccine Efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "INDETERMINEE"
+  },
+  {
+    "idEtude": "NCT03165617",
+    "titre": "Secondary Efficacy #2: First Occurrence of RT-PCR-confirmed Influenza Due to Any Influenza Type A or B Strain Regardless of Antigenic Match to the Strains Selected for the Seasonal Vaccine",
+    "efficacite": 54.63,
+    "intervalleMin": 45.67,
+    "intervalleMax": 62.12,
+    "nomVaccin": "QIVc",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Influenza, Human"
+    ],
+    "description": "The endpoint was defined as the time from the last study vaccination to the onset of the first occurrence of RT-PCR-confirmed influenza due to any influenza Type A or B strain regardless of antigenic match to the strains selected for the seasonal vaccine, that occurred more than 14 days after the last vaccination until the end of the influenza season in subjects 2 to \\<18 years, 2 to \\<9 years, 4 to \\<18 years, and 9 to \\<18 years\n\nDataset used: FAS Efficacy - All subjects in the All Enrolled Set who received at least one dose of study vaccine and were evaluated for efficacy from 14 days after the last vaccination.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Absolute Vaccine Efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "INDETERMINEE"
+  },
+  {
+    "idEtude": "NCT03165617",
+    "titre": "Secondary Efficacy #2: First Occurrence of RT-PCR-confirmed Influenza Due to Any Influenza Type A or B Strain Regardless of Antigenic Match to the Strains Selected for the Seasonal Vaccine",
+    "efficacite": 60.78,
+    "intervalleMin": 49.01,
+    "intervalleMax": 69.83,
+    "nomVaccin": "QIVc",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Influenza, Human"
+    ],
+    "description": "The endpoint was defined as the time from the last study vaccination to the onset of the first occurrence of RT-PCR-confirmed influenza due to any influenza Type A or B strain regardless of antigenic match to the strains selected for the seasonal vaccine, that occurred more than 14 days after the last vaccination until the end of the influenza season in subjects 2 to \\<18 years, 2 to \\<9 years, 4 to \\<18 years, and 9 to \\<18 years\n\nDataset used: FAS Efficacy - All subjects in the All Enrolled Set who received at least one dose of study vaccine and were evaluated for efficacy from 14 days after the last vaccination.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Absolute Vaccine Efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "INDETERMINEE"
+  },
+  {
+    "idEtude": "NCT03165617",
+    "titre": "Secondary Efficacy #2: First Occurrence of RT-PCR-confirmed Influenza Due to Any Influenza Type A or B Strain Regardless of Antigenic Match to the Strains Selected for the Seasonal Vaccine",
+    "efficacite": 59.66,
+    "intervalleMin": 49.08,
+    "intervalleMax": 68.05,
+    "nomVaccin": "QIVc",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Influenza, Human"
+    ],
+    "description": "The endpoint was defined as the time from the last study vaccination to the onset of the first occurrence of RT-PCR-confirmed influenza due to any influenza Type A or B strain regardless of antigenic match to the strains selected for the seasonal vaccine, that occurred more than 14 days after the last vaccination until the end of the influenza season in subjects 2 to \\<18 years, 2 to \\<9 years, 4 to \\<18 years, and 9 to \\<18 years\n\nDataset used: FAS Efficacy - All subjects in the All Enrolled Set who received at least one dose of study vaccine and were evaluated for efficacy from 14 days after the last vaccination.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Absolute Vaccine Efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "INDETERMINEE"
+  },
+  {
+    "idEtude": "NCT03165617",
+    "titre": "Secondary Efficacy #2: First Occurrence of RT-PCR-confirmed Influenza Due to Any Influenza Type A or B Strain Regardless of Antigenic Match to the Strains Selected for the Seasonal Vaccine",
+    "efficacite": 60.72,
+    "intervalleMin": 42.14,
+    "intervalleMax": 73.33,
+    "nomVaccin": "QIVc",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Influenza, Human"
+    ],
+    "description": "The endpoint was defined as the time from the last study vaccination to the onset of the first occurrence of RT-PCR-confirmed influenza due to any influenza Type A or B strain regardless of antigenic match to the strains selected for the seasonal vaccine, that occurred more than 14 days after the last vaccination until the end of the influenza season in subjects 2 to \\<18 years, 2 to \\<9 years, 4 to \\<18 years, and 9 to \\<18 years\n\nDataset used: FAS Efficacy - All subjects in the All Enrolled Set who received at least one dose of study vaccine and were evaluated for efficacy from 14 days after the last vaccination.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Absolute Vaccine Efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "INDETERMINEE"
+  },
+  {
+    "idEtude": "NCT03165617",
+    "titre": "Secondary Efficacy #3: First Occurrence of Culture-confirmed Influenza Due to Any Influenza Type A or B Strain Regardless of Antigenic Match to the Strains Selected for the Seasonal Vaccine",
+    "efficacite": 60.81,
+    "intervalleMin": 51.3,
+    "intervalleMax": 68.46,
+    "nomVaccin": "QIVc",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Influenza, Human"
+    ],
+    "description": "The secondary endpoint was defined as the time from the last study vaccination to the onset of the first occurrence of culture-confirmed influenza due to any influenza Type A or B strain regardless of antigenic match to the strains selected for the seasonal vaccine, that occurred more than 14 days after the last vaccination until the end of the influenza season in subjects 2 to \\<18 years, 2 to \\<9 years, 4 to \\<18 years, and 9 to \\<18 years.\n\nDataset used: FAS Efficacy",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Absolute Vaccine Efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "INDETERMINEE"
+  },
+  {
+    "idEtude": "NCT03165617",
+    "titre": "Secondary Efficacy #3: First Occurrence of Culture-confirmed Influenza Due to Any Influenza Type A or B Strain Regardless of Antigenic Match to the Strains Selected for the Seasonal Vaccine",
+    "efficacite": 60.78,
+    "intervalleMin": 49.01,
+    "intervalleMax": 69.83,
+    "nomVaccin": "QIVc",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Influenza, Human"
+    ],
+    "description": "The secondary endpoint was defined as the time from the last study vaccination to the onset of the first occurrence of culture-confirmed influenza due to any influenza Type A or B strain regardless of antigenic match to the strains selected for the seasonal vaccine, that occurred more than 14 days after the last vaccination until the end of the influenza season in subjects 2 to \\<18 years, 2 to \\<9 years, 4 to \\<18 years, and 9 to \\<18 years.\n\nDataset used: FAS Efficacy",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Absolute Vaccine Efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "INDETERMINEE"
+  },
+  {
+    "idEtude": "NCT03165617",
+    "titre": "Secondary Efficacy #3: First Occurrence of Culture-confirmed Influenza Due to Any Influenza Type A or B Strain Regardless of Antigenic Match to the Strains Selected for the Seasonal Vaccine",
+    "efficacite": 59.66,
+    "intervalleMin": 49.08,
+    "intervalleMax": 68.05,
+    "nomVaccin": "QIVc",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Influenza, Human"
+    ],
+    "description": "The secondary endpoint was defined as the time from the last study vaccination to the onset of the first occurrence of culture-confirmed influenza due to any influenza Type A or B strain regardless of antigenic match to the strains selected for the seasonal vaccine, that occurred more than 14 days after the last vaccination until the end of the influenza season in subjects 2 to \\<18 years, 2 to \\<9 years, 4 to \\<18 years, and 9 to \\<18 years.\n\nDataset used: FAS Efficacy",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Absolute Vaccine Efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "INDETERMINEE"
+  },
+  {
+    "idEtude": "NCT03165617",
+    "titre": "Secondary Efficacy #3: First Occurrence of Culture-confirmed Influenza Due to Any Influenza Type A or B Strain Regardless of Antigenic Match to the Strains Selected for the Seasonal Vaccine",
+    "efficacite": 60.72,
+    "intervalleMin": 42.14,
+    "intervalleMax": 73.33,
+    "nomVaccin": "QIVc",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Influenza, Human"
+    ],
+    "description": "The secondary endpoint was defined as the time from the last study vaccination to the onset of the first occurrence of culture-confirmed influenza due to any influenza Type A or B strain regardless of antigenic match to the strains selected for the seasonal vaccine, that occurred more than 14 days after the last vaccination until the end of the influenza season in subjects 2 to \\<18 years, 2 to \\<9 years, 4 to \\<18 years, and 9 to \\<18 years.\n\nDataset used: FAS Efficacy",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Absolute Vaccine Efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "INDETERMINEE"
+  },
+  {
+    "idEtude": "NCT03165617",
+    "titre": "Secondary Efficacy #4: First Occurrence of Culture-confirmed Influenza Due to Influenza Type A or B Strain Antigenically Matched to the Strains Selected for the Seasonal Vaccine",
+    "efficacite": 63.64,
+    "intervalleMin": 53.64,
+    "intervalleMax": 71.48,
+    "nomVaccin": "QIVc",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Influenza, Human"
+    ],
+    "description": "The endpoint was defined as the time from the last study vaccination to the onset of the first occurrence of culture-confirmed influenza due to influenza Type A or B strain antigenically matched to the strains selected for the seasonal vaccine, that occurred more than 14 days after the last vaccination until the end of the influenza season in subjects 2 to \\<18 years, 2 to \\<9 years, 4 to \\<18 years, and 9 to \\<18 years.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Absolute Vaccine Efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "INDETERMINEE"
+  },
+  {
+    "idEtude": "NCT03165617",
+    "titre": "Secondary Efficacy #4: First Occurrence of Culture-confirmed Influenza Due to Influenza Type A or B Strain Antigenically Matched to the Strains Selected for the Seasonal Vaccine",
+    "efficacite": 63.04,
+    "intervalleMin": 50.66,
+    "intervalleMax": 72.32,
+    "nomVaccin": "QIVc",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Influenza, Human"
+    ],
+    "description": "The endpoint was defined as the time from the last study vaccination to the onset of the first occurrence of culture-confirmed influenza due to influenza Type A or B strain antigenically matched to the strains selected for the seasonal vaccine, that occurred more than 14 days after the last vaccination until the end of the influenza season in subjects 2 to \\<18 years, 2 to \\<9 years, 4 to \\<18 years, and 9 to \\<18 years.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Absolute Vaccine Efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "INDETERMINEE"
+  },
+  {
+    "idEtude": "NCT03165617",
+    "titre": "Secondary Efficacy #4: First Occurrence of Culture-confirmed Influenza Due to Influenza Type A or B Strain Antigenically Matched to the Strains Selected for the Seasonal Vaccine",
+    "efficacite": 61.58,
+    "intervalleMin": 50.25,
+    "intervalleMax": 70.53,
+    "nomVaccin": "QIVc",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Influenza, Human"
+    ],
+    "description": "The endpoint was defined as the time from the last study vaccination to the onset of the first occurrence of culture-confirmed influenza due to influenza Type A or B strain antigenically matched to the strains selected for the seasonal vaccine, that occurred more than 14 days after the last vaccination until the end of the influenza season in subjects 2 to \\<18 years, 2 to \\<9 years, 4 to \\<18 years, and 9 to \\<18 years.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Absolute Vaccine Efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "INDETERMINEE"
+  },
+  {
+    "idEtude": "NCT03165617",
+    "titre": "Secondary Efficacy #4: First Occurrence of Culture-confirmed Influenza Due to Influenza Type A or B Strain Antigenically Matched to the Strains Selected for the Seasonal Vaccine",
+    "efficacite": 64.78,
+    "intervalleMin": 44.84,
+    "intervalleMax": 77.51,
+    "nomVaccin": "QIVc",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Influenza, Human"
+    ],
+    "description": "The endpoint was defined as the time from the last study vaccination to the onset of the first occurrence of culture-confirmed influenza due to influenza Type A or B strain antigenically matched to the strains selected for the seasonal vaccine, that occurred more than 14 days after the last vaccination until the end of the influenza season in subjects 2 to \\<18 years, 2 to \\<9 years, 4 to \\<18 years, and 9 to \\<18 years.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Absolute Vaccine Efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "INDETERMINEE"
+  },
+  {
+    "idEtude": "NCT04811664",
+    "titre": "Efficacy of Moderna COVID-19 Vaccine Against SARS-CoV-2 Infection",
+    "efficacite": 52.6,
+    "intervalleMin": -14.1,
+    "intervalleMax": 80.3,
+    "nomVaccin": "Moderna COVID-19 Vaccine",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "SARS-CoV-2 Infection"
+    ],
+    "description": "Incidence of SARS-CoV-2 infection diagnosed by study PCR among baseline negative participants, with exposure starting from first study PCR and censored at last PCR/outside vaccination and exposure period for the Immediate arm additionally limited to period after the second vaccine dose (period unrestricted for Standard of Care and Vaccine Declined arms: by definition corresponds to unvaccinated exposure). Exact confidence interval.",
+    "typeMesure": "PRIMARY",
+    "typeAnalyse": "Vaccine efficacy, (1-HR) *100%",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "INFECTION"
+  },
+  {
+    "idEtude": "NCT04811664",
+    "titre": "Efficacy of Moderna COVID-19 Vaccine Against COVID-19 Disease Confirmed by PCR Test and Symptoms",
+    "efficacite": 71,
+    "intervalleMin": -9.5,
+    "intervalleMax": 92.3,
+    "nomVaccin": "Moderna COVID-19 Vaccine",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "SARS-CoV-2 Infection"
+    ],
+    "description": "Incidence of study PCR-confirmed SARS-CoV-2 infection and concurrent symptoms captured by daily or weekly symptom reporting (at least one of the following: hospitalization, fever, chills, cough, shortness of breath, difficulty breathing, tiredness/fatigue, muscle aches, joint aches, body aches, headache, change in sense of taste, change in sense of smell, sore throat, nasal congestion, runny nose, nausea, vomiting, diarrhea, oral ulcers and clinical or radiographical evidence of pneumonia) among baseline negative participants. Exposure starting from first study PCR and censored at last PCR/outside vaccination. Participants without concurrent symptom data were assumed not symptomatic and were additionally censored at SARS-CoV-2 infection. Exposure period for the Immediate arm additionally limited to period after the second vaccine dose (period unrestricted for Standard of Care and Vaccine Declined arms: by definition corresponds to unvaccinated exposure). Exact confidence interval.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Vaccine efficacy, (1-HR) *100%",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "SYMPTOMES"
+  },
+  {
+    "idEtude": "NCT04811664",
+    "titre": "Efficacy of Moderna COVID-19 Vaccine Against SARS-CoV-2 Infection Regardless of Baseline Negativity",
+    "efficacite": 41.2,
+    "intervalleMin": -37.7,
+    "intervalleMax": 74.9,
+    "nomVaccin": "Moderna COVID-19 Vaccine",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "SARS-CoV-2 Infection"
+    ],
+    "description": "Incidence of SARS-CoV-2 infection diagnosed by study PCR among FAS-P participants, with exposure starting from first study PCR and censored at last PCR/outside vaccination and exposure period for the Immediate arm additionally limited to period after the second vaccine dose (period unrestricted for Standard of Care and Vaccine Declined arms: by definition corresponds to unvaccinated exposure). Exact confidence interval.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Vaccine efficacy, (1-HR) *100%",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "INFECTION"
+  },
+  {
+    "idEtude": "NCT04424316",
+    "titre": "Percentage of Infant Participants With Medically Attended Lower Respiratory Tract Illness (MA-LRTI) Cases Due to RSV Occurring Within 90 Days After Birth (Efficacy)",
+    "efficacite": 57.6,
+    "intervalleMin": 31.3,
+    "intervalleMax": 74.6,
+    "nomVaccin": "RSVpreF",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Respiratory Tract Infection"
+    ],
+    "description": "Results are presented as confirmed by endpoint adjudication committee. MA-LRTI case: infant with an MA-RTI visit with age related fast breathing (respiratory rate \\[RR\\] more than or equal to \\[\\>=\\] 60 breaths per minute \\[bpm\\] for less than \\[\\<\\] 2 months of age \\[\\<60 days of age\\], \\>=50 bpm for \\>=2 months to \\<12 months of age, or \\>=40 bpm for \\>=12 months to 24 months of age) or oxygen saturation (SpO2) \\<95 percent (%) or chest wall indrawing and RSV positive test results by reverse transcription-polymerase chain reaction (RT-PCR) testing of midturbinate nasal swab samples.",
+    "typeMesure": "PRIMARY",
+    "typeAnalyse": "Vaccine Efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "SYMPTOMES"
+  },
+  {
+    "idEtude": "NCT04424316",
+    "titre": "Percentage of Infant Participants With MA-LRTI Cases Due to RSV Occurring Within 120 Days After Birth (Efficacy)",
+    "efficacite": 54.5,
+    "intervalleMin": 33.2,
+    "intervalleMax": 69.5,
+    "nomVaccin": "RSVpreF",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Respiratory Tract Infection"
+    ],
+    "description": "Results are presented as confirmed by endpoint adjudication committee. MA-LRTI case: Infant with an MA-RTI visit with age related fast breathing (RR \\>=60 bpm for \\<2 months of age \\[\\<60 days of age\\], \\>=50 bpm for \\>=2 months to \\<12 months of age, or \\>=40 bpm for \\>=12 months to 24 months of age) or SpO2 \\<95% or chest wall indrawing and RSV positive test results by RT-PCR testing of midturbinate nasal swab samples.",
+    "typeMesure": "PRIMARY",
+    "typeAnalyse": "Vaccine Efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "SYMPTOMES"
+  },
+  {
+    "idEtude": "NCT04424316",
+    "titre": "Percentage of Infant Participants With MA-LRTI Cases Due to RSV Occurring Within 150 Days After Birth (Efficacy)",
+    "efficacite": 50,
+    "intervalleMin": 30.3,
+    "intervalleMax": 64.5,
+    "nomVaccin": "RSVpreF",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Respiratory Tract Infection"
+    ],
+    "description": "Results are presented as confirmed by endpoint adjudication committee. MA-LRTI case: Infant with an MA-RTI visit with age related fast breathing (RR \\>=60 bpm for \\<2 months of age \\[\\<60 days of age\\], \\>=50 bpm for \\>=2 months to \\<12 months of age, or \\>=40 bpm for \\>=12 months to 24 months of age) or SpO2 \\<95% or chest wall indrawing and RSV positive test results by RT-PCR testing of midturbinate nasal swab samples.",
+    "typeMesure": "PRIMARY",
+    "typeAnalyse": "Vaccine Efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "SYMPTOMES"
+  },
+  {
+    "idEtude": "NCT04424316",
+    "titre": "Percentage of Infant Participants With MA-LRTI Cases Due to RSV Occurring Within 180 Days After Birth (Efficacy)",
+    "efficacite": 49.2,
+    "intervalleMin": 31.4,
+    "intervalleMax": 62.8,
+    "nomVaccin": "RSVpreF",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Respiratory Tract Infection"
+    ],
+    "description": "Results are presented as confirmed by endpoint adjudication committee. MA-LRTI case: Infant with an MA-RTI visit with age related fast breathing (RR \\>=60 bpm for \\<2 months of age \\[\\<60 days of age\\], \\>=50 bpm for \\>=2 months to \\<12 months of age, or \\>=40 bpm for \\>=12 months to 24 months of age) or SpO2 \\<95% or chest wall indrawing and RSV positive test results by RT-PCR testing of midturbinate nasal swab samples.",
+    "typeMesure": "PRIMARY",
+    "typeAnalyse": "Vaccine Efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "SYMPTOMES"
+  },
+  {
+    "idEtude": "NCT04424316",
+    "titre": "Percentage of Infant Participants With Severe MA-LRTI Cases Due to RSV Occurring Within 90 Days After Birth (Efficacy)",
+    "efficacite": 82.4,
+    "intervalleMin": 57.5,
+    "intervalleMax": 93.9,
+    "nomVaccin": "RSVpreF",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Respiratory Tract Infection"
+    ],
+    "description": "Results are presented as confirmed by endpoint adjudication committee. Severe MA-LRTI cases were a subset of MA-LRTI cases, and all severe MA-LRTI cases included MA-LRTI cases. Severe MA-LRTI case was an RSV positively adjudicated event which met the following defined criteria: an infant with an MA-RTI visit and aged associated fast breathing (RR \\>=70 bpm for \\<2 months of age \\[\\<60 days of age\\], \\>=60 bpm for \\>=2 months to \\<12 months of age, or \\>=50 bpm for \\>=12 months to 24 months of age) or SpO2 \\<93% or high-flow nasal cannula or mechanical ventilation (i.e., invasive or non-invasive) or intensive care unit (ICU) admission for more than (\\>) 4 hours or failure to respond/unconscious.",
+    "typeMesure": "PRIMARY",
+    "typeAnalyse": "Vaccine Efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "FORME_GRAVE"
+  },
+  {
+    "idEtude": "NCT04424316",
+    "titre": "Percentage of Infant Participants With Severe MA-LRTI Cases Due to RSV Occurring Within 120 Days After Birth (Efficacy)",
+    "efficacite": 73.5,
+    "intervalleMin": 50.3,
+    "intervalleMax": 86.8,
+    "nomVaccin": "RSVpreF",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Respiratory Tract Infection"
+    ],
+    "description": "Results are presented as confirmed by endpoint adjudication committee. Severe MA-LRTI cases were a subset of MA-LRTI cases, and all severe MA-LRTI cases were included MA-LRTI cases. Severe MA-LRTI case was an RSV positively adjudicated event which met the following defined criteria: an infant with an MA-RTI visit and aged associated fast breathing (RR \\>=70 bpm for \\<2 months of age \\[\\<60 days of age\\], \\>=60 bpm for \\>=2 months to \\<12 months of age, or \\>=50 bpm for \\>=12 months to 24 months of age) or SpO2 \\<93% or high-flow nasal cannula or mechanical ventilation (i.e., invasive or non-invasive) or ICU admission for \\>4 hours or failure to respond/unconscious.",
+    "typeMesure": "PRIMARY",
+    "typeAnalyse": "Vaccine Efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "FORME_GRAVE"
+  },
+  {
+    "idEtude": "NCT04424316",
+    "titre": "Percentage of Infant Participants With Severe MA-LRTI Cases Due to RSV Occurring Within 150 Days After Birth (Efficacy)",
+    "efficacite": 70.5,
+    "intervalleMin": 49.4,
+    "intervalleMax": 83.6,
+    "nomVaccin": "RSVpreF",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Respiratory Tract Infection"
+    ],
+    "description": "Results are presented as confirmed by endpoint adjudication committee. Severe MA-LRTI cases were a subset of MA-LRTI cases, and all severe MA-LRTI cases were included MA-LRTI cases. Severe MA-LRTI case was an RSV positively adjudicated event which met the following defined criteria: an infant with an MA-RTI visit and aged associated fast breathing (RR \\>=70 bpm for \\<2 months of age \\[\\<60 days of age\\], \\>=60 bpm for \\>=2 months to \\<12 months of age, or \\>=50 bpm for \\>=12 months to 24 months of age) or SpO2 \\<93% or high-flow nasal cannula or mechanical ventilation (i.e., invasive or non-invasive) or ICU admission for \\>4 hours or failure to respond/unconscious.",
+    "typeMesure": "PRIMARY",
+    "typeAnalyse": "Vaccine Efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "FORME_GRAVE"
+  },
+  {
+    "idEtude": "NCT04424316",
+    "titre": "Percentage of Infant Participants With Severe MA-LRTI Cases Due to RSV Occurring Within 180 Days After Birth (Efficacy)",
+    "efficacite": 70,
+    "intervalleMin": 50.6,
+    "intervalleMax": 82.5,
+    "nomVaccin": "RSVpreF",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Respiratory Tract Infection"
+    ],
+    "description": "Results are presented as confirmed by endpoint adjudication committee. Severe MA-LRTI cases were a subset of MA-LRTI cases, and all severe MA-LRTI cases were included MA-LRTI cases. Severe MA-LRTI case was an RSV positively adjudicated event which met the following defined criteria: an infant with an MA-RTI visit and aged associated fast breathing (RR \\>=70 bpm for \\<2 months of age \\[\\<60 days of age\\], \\>=60 bpm for \\>=2 months to \\<12 months of age, or \\>=50 bpm for \\>=12 months to 24 months of age) or SpO2 \\<93% or high-flow nasal cannula or mechanical ventilation (i.e., invasive or non-invasive) or ICU admission for \\>4 hours or failure to respond/unconscious.",
+    "typeMesure": "PRIMARY",
+    "typeAnalyse": "Vaccine Efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "FORME_GRAVE"
+  },
+  {
+    "idEtude": "NCT04424316",
+    "titre": "Percentage of Infant Participants With Cases of Hospitalization Due to RSV Within 90, 120, 150, 180 and 360 Days After Birth (Efficacy)",
+    "efficacite": 69.7,
+    "intervalleMin": 37.1,
+    "intervalleMax": 86.7,
+    "nomVaccin": "RSVpreF",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Respiratory Tract Infection"
+    ],
+    "description": "Results are reported as confirmed by endpoint adjudication committee.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Vaccine efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "HOSPITALISATION"
+  },
+  {
+    "idEtude": "NCT04424316",
+    "titre": "Percentage of Infant Participants With Cases of Hospitalization Due to RSV Within 90, 120, 150, 180 and 360 Days After Birth (Efficacy)",
+    "efficacite": 61.5,
+    "intervalleMin": 28.6,
+    "intervalleMax": 80.3,
+    "nomVaccin": "RSVpreF",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Respiratory Tract Infection"
+    ],
+    "description": "Results are reported as confirmed by endpoint adjudication committee.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Vaccine efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "HOSPITALISATION"
+  },
+  {
+    "idEtude": "NCT04424316",
+    "titre": "Percentage of Infant Participants With Cases of Hospitalization Due to RSV Within 90, 120, 150, 180 and 360 Days After Birth (Efficacy)",
+    "efficacite": 57.1,
+    "intervalleMin": 23.9,
+    "intervalleMax": 76.8,
+    "nomVaccin": "RSVpreF",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Respiratory Tract Infection"
+    ],
+    "description": "Results are reported as confirmed by endpoint adjudication committee.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Vaccine efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "HOSPITALISATION"
+  },
+  {
+    "idEtude": "NCT04424316",
+    "titre": "Percentage of Infant Participants With Cases of Hospitalization Due to RSV Within 90, 120, 150, 180 and 360 Days After Birth (Efficacy)",
+    "efficacite": 55.3,
+    "intervalleMin": 23.8,
+    "intervalleMax": 74.6,
+    "nomVaccin": "RSVpreF",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Respiratory Tract Infection"
+    ],
+    "description": "Results are reported as confirmed by endpoint adjudication committee.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Vaccine efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "HOSPITALISATION"
+  },
+  {
+    "idEtude": "NCT04424316",
+    "titre": "Percentage of Infant Participants With Cases of Hospitalization Due to RSV Within 90, 120, 150, 180 and 360 Days After Birth (Efficacy)",
+    "efficacite": 24.2,
+    "intervalleMin": -11.1,
+    "intervalleMax": 48.6,
+    "nomVaccin": "RSVpreF",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Respiratory Tract Infection"
+    ],
+    "description": "Results are reported as confirmed by endpoint adjudication committee.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Vaccine efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "HOSPITALISATION"
+  },
+  {
+    "idEtude": "NCT04424316",
+    "titre": "Percentage of Infant Participants With MA-LRTI Cases Due to Any Cause With Protocol Defined Criteria Occurring Within 90, 120, 150, 180 and 360 Days After Birth (Efficacy)",
+    "efficacite": 9.5,
+    "intervalleMin": -10.1,
+    "intervalleMax": 25.7,
+    "nomVaccin": "RSVpreF",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Respiratory Tract Infection"
+    ],
+    "description": "MA-LRTI cases due to any cause was defined as an infant with a MA-RTI visit with age related fast breathing (RR \\>=60 bpm for \\<2 months of age \\[\\<60 days of age\\], \\>=50 bpm for \\>=2 months to \\<12 months of age, or \\>=40 bpm for \\>=12 months to 24 months of age) or SpO2 \\<95% or chest wall indrawing.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Vaccine efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "SYMPTOMES"
+  },
+  {
+    "idEtude": "NCT04424316",
+    "titre": "Percentage of Infant Participants With MA-LRTI Cases Due to Any Cause With Protocol Defined Criteria Occurring Within 90, 120, 150, 180 and 360 Days After Birth (Efficacy)",
+    "efficacite": 6.7,
+    "intervalleMin": -9.8,
+    "intervalleMax": 20.7,
+    "nomVaccin": "RSVpreF",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Respiratory Tract Infection"
+    ],
+    "description": "MA-LRTI cases due to any cause was defined as an infant with a MA-RTI visit with age related fast breathing (RR \\>=60 bpm for \\<2 months of age \\[\\<60 days of age\\], \\>=50 bpm for \\>=2 months to \\<12 months of age, or \\>=40 bpm for \\>=12 months to 24 months of age) or SpO2 \\<95% or chest wall indrawing.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Vaccine efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "SYMPTOMES"
+  },
+  {
+    "idEtude": "NCT04424316",
+    "titre": "Percentage of Infant Participants With MA-LRTI Cases Due to Any Cause With Protocol Defined Criteria Occurring Within 90, 120, 150, 180 and 360 Days After Birth (Efficacy)",
+    "efficacite": 7.7,
+    "intervalleMin": -6.5,
+    "intervalleMax": 20.1,
+    "nomVaccin": "RSVpreF",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Respiratory Tract Infection"
+    ],
+    "description": "MA-LRTI cases due to any cause was defined as an infant with a MA-RTI visit with age related fast breathing (RR \\>=60 bpm for \\<2 months of age \\[\\<60 days of age\\], \\>=50 bpm for \\>=2 months to \\<12 months of age, or \\>=40 bpm for \\>=12 months to 24 months of age) or SpO2 \\<95% or chest wall indrawing.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Vaccine efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "SYMPTOMES"
+  },
+  {
+    "idEtude": "NCT04424316",
+    "titre": "Percentage of Infant Participants With MA-LRTI Cases Due to Any Cause With Protocol Defined Criteria Occurring Within 90, 120, 150, 180 and 360 Days After Birth (Efficacy)",
+    "efficacite": 4.1,
+    "intervalleMin": -9.5,
+    "intervalleMax": 16,
+    "nomVaccin": "RSVpreF",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Respiratory Tract Infection"
+    ],
+    "description": "MA-LRTI cases due to any cause was defined as an infant with a MA-RTI visit with age related fast breathing (RR \\>=60 bpm for \\<2 months of age \\[\\<60 days of age\\], \\>=50 bpm for \\>=2 months to \\<12 months of age, or \\>=40 bpm for \\>=12 months to 24 months of age) or SpO2 \\<95% or chest wall indrawing.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Vaccine efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "SYMPTOMES"
+  },
+  {
+    "idEtude": "NCT04424316",
+    "titre": "Percentage of Infant Participants With MA-LRTI Cases Due to Any Cause With Protocol Defined Criteria Occurring Within 90, 120, 150, 180 and 360 Days After Birth (Efficacy)",
+    "efficacite": 4.6,
+    "intervalleMin": -6.6,
+    "intervalleMax": 14.6,
+    "nomVaccin": "RSVpreF",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Respiratory Tract Infection"
+    ],
+    "description": "MA-LRTI cases due to any cause was defined as an infant with a MA-RTI visit with age related fast breathing (RR \\>=60 bpm for \\<2 months of age \\[\\<60 days of age\\], \\>=50 bpm for \\>=2 months to \\<12 months of age, or \\>=40 bpm for \\>=12 months to 24 months of age) or SpO2 \\<95% or chest wall indrawing.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Vaccine efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "SYMPTOMES"
+  },
+  {
+    "idEtude": "NCT04424316",
+    "titre": "Percentage of Infant Participants With MA-LRTI Cases Due to RSV Occurring Within 210, 240, 270 and 360 Days After Birth (Efficacy)",
+    "efficacite": 43.8,
+    "intervalleMin": 25.6,
+    "intervalleMax": 57.7,
+    "nomVaccin": "RSVpreF",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Respiratory Tract Infection"
+    ],
+    "description": "Results are presented as confirmed by endpoint adjudication committee. MA-LRTI case: Infant with an MA-RTI visit with age related fast breathing (RR \\>=60 bpm for \\<2 months of age \\[\\<60 days of age\\], \\>=50 bpm for \\>=2 months to \\<12 months of age, or \\>=40 bpm for \\>=12 months to 24 months of age) or SpO2 \\<95% or chest wall indrawing and RSV positive test results by RT-PCR testing of midturbinate nasal swab samples.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Vaccine efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "SYMPTOMES"
+  },
+  {
+    "idEtude": "NCT04424316",
+    "titre": "Percentage of Infant Participants With MA-LRTI Cases Due to RSV Occurring Within 210, 240, 270 and 360 Days After Birth (Efficacy)",
+    "efficacite": 39.7,
+    "intervalleMin": 21.3,
+    "intervalleMax": 54.1,
+    "nomVaccin": "RSVpreF",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Respiratory Tract Infection"
+    ],
+    "description": "Results are presented as confirmed by endpoint adjudication committee. MA-LRTI case: Infant with an MA-RTI visit with age related fast breathing (RR \\>=60 bpm for \\<2 months of age \\[\\<60 days of age\\], \\>=50 bpm for \\>=2 months to \\<12 months of age, or \\>=40 bpm for \\>=12 months to 24 months of age) or SpO2 \\<95% or chest wall indrawing and RSV positive test results by RT-PCR testing of midturbinate nasal swab samples.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Vaccine efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "SYMPTOMES"
+  },
+  {
+    "idEtude": "NCT04424316",
+    "titre": "Percentage of Infant Participants With MA-LRTI Cases Due to RSV Occurring Within 210, 240, 270 and 360 Days After Birth (Efficacy)",
+    "efficacite": 35,
+    "intervalleMin": 16.1,
+    "intervalleMax": 49.9,
+    "nomVaccin": "RSVpreF",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Respiratory Tract Infection"
+    ],
+    "description": "Results are presented as confirmed by endpoint adjudication committee. MA-LRTI case: Infant with an MA-RTI visit with age related fast breathing (RR \\>=60 bpm for \\<2 months of age \\[\\<60 days of age\\], \\>=50 bpm for \\>=2 months to \\<12 months of age, or \\>=40 bpm for \\>=12 months to 24 months of age) or SpO2 \\<95% or chest wall indrawing and RSV positive test results by RT-PCR testing of midturbinate nasal swab samples.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Vaccine efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "SYMPTOMES"
+  },
+  {
+    "idEtude": "NCT04424316",
+    "titre": "Percentage of Infant Participants With MA-LRTI Cases Due to RSV Occurring Within 210, 240, 270 and 360 Days After Birth (Efficacy)",
+    "efficacite": 33,
+    "intervalleMin": 15.2,
+    "intervalleMax": 47.1,
+    "nomVaccin": "RSVpreF",
+    "typeVaccin": "BIOLOGICAL",
+    "maladies": [
+      "Respiratory Tract Infection"
+    ],
+    "description": "Results are presented as confirmed by endpoint adjudication committee. MA-LRTI case: Infant with an MA-RTI visit with age related fast breathing (RR \\>=60 bpm for \\<2 months of age \\[\\<60 days of age\\], \\>=50 bpm for \\>=2 months to \\<12 months of age, or \\>=40 bpm for \\>=12 months to 24 months of age) or SpO2 \\<95% or chest wall indrawing and RSV positive test results by RT-PCR testing of midturbinate nasal swab samples.",
+    "typeMesure": "SECONDARY",
+    "typeAnalyse": "Vaccine efficacy",
+    "niveauConfiance": "95",
+    "cibleEfficacite": "SYMPTOMES"
+  }
+]

@@ -67,11 +67,11 @@ Avec les paramètres de l’étape 1, tu dois obtenir un pic de **315,94 infect�
 
 Chaque scénario part de 1 000 personnes, dont 10 infectées, et dure 90 jours, avec 20 lits et un taux d’hospitalisation de 10 %. L’historique doit contenir 91 objets. Le pourcentage infecté inclut les infectés du jour 0, même s’ils ont quitté la catégorie I à la fin.
 
-| Scénario | β | γ | Pic I | Jour du pic | Première saturation | Jours saturés | Besoin maximal | Population infectée |
-| --- | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: |
-| Optimiste | 0,15 | 0,20 | 10,00 | 0 | Aucune | 0 | 1 | 3,72 % |
-| Intermédiaire | 0,30 | 0,10 | 315,94 | 28 | 20 | 20 | 32 | 94,69 % |
-| Pessimiste | 0,50 | 0,08 | 578,96 | 17 | 10 | 23 | 58 | 99,90 % |
+| Scénario      |    β |    γ |  Pic I | Jour du pic | Première saturation | Jours saturés | Besoin maximal | Population infectée |
+| ------------- | ---: | ---: | -----: | ----------: | ------------------- | ------------: | -------------: | ------------------: |
+| Optimiste     | 0,15 | 0,20 |  10,00 |           0 | Aucune              |             0 |              1 |              3,72 % |
+| Intermédiaire | 0,30 | 0,10 | 315,94 |          28 | 20                  |            20 |             32 |             94,69 % |
+| Pessimiste    | 0,50 | 0,08 | 578,96 |          17 | 10                  |            23 |             58 |             99,90 % |
 
 ### 6 et 7 : Vérifier dans la page
 

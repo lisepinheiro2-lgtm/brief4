@@ -1,32 +1,13 @@
-// EXEMPLES : modifier le DOM, lire un champ, écouter un clic.
-// Ces exemples utilisent les identifiants de la page rappels.html.
-// Pour les tester, ouvrez cette page plutôt que l'interface du simulateur.
-// HTML : <input id="prenom" value="Lina"><button id="bonjour">Saluer</button>
-// HTML : <p id="message">En attente</p>
-// const champ = document.getElementById("prenom");
-// const texte = document.getElementById("message");
-// const boutonExemple = document.getElementById("bonjour");
-// function saluerExemple() {
-//     texte.textContent = "Bonjour " + champ.value;
-// }
-// boutonExemple.addEventListener("click", saluerExemple);
-// Pour un nombre : Number("12") donne 12. Sans conversion, "12" + 1 donne "121".
-// Pour afficher deux décimales : (3.14159).toFixed(2) donne "3.14" (une chaîne).
-
-// Étape 6 : Le DOM représente la page HTML sous forme d'objets manipulables en JavaScript.
-// getElementById retrouve un élément par son attribut id. Il retourne null si l'id est introuvable.
 const formulaire = document.getElementById("parametres");
 const etat = document.getElementById("etat");
 const champPopulation = document.getElementById("population");
 const button = document.getElementById("lancer");
 
 function lancerSimulation() {
-  // Le navigateur vérifie les champs obligatoires, leurs bornes et le pas indiqué en HTML.
   if (!formulaire.reportValidity()) {
     return;
   }
 
-  // .value donne une chaîne, même pour un champ numérique. Number() la convertit en nombre.
   const population = Number(champPopulation.value);
   const infectesInitiaux = Number(
     document.getElementById("infectes-initiaux").value,
@@ -80,7 +61,6 @@ function lancerSimulation() {
       return;
     }
 
-    // textContent remplace le texte affiché dans l'élément. toFixed(2) formate l'affichage.
     const elementMaximum = document.getElementById("maximum");
     elementMaximum.textContent = pic.maximum.toFixed(2);
     const jourPic = document.getElementById("jour-pic");
@@ -105,3 +85,78 @@ function lancerSimulation() {
 }
 
 button.addEventListener("click", lancerSimulation);
+
+async function chargerVaccins() {
+  const selectVirus = document.getElementById("virus");
+  const selectVaccin = document.getElementById("vaccin");
+  const champEfficacite = document.getElementById("efficacite-vaccin");
+  const sourceVaccin = document.getElementById("source-vaccin");
+
+  try {
+    const response = await fetch("./vaccins.json");
+
+    if (!response.ok) {
+      throw new Error(`Erreur HTTP ${response.status}`);
+    }
+
+    const data = await response.json();
+    const virus = [...new Set(data.flatMap((vaccin) => vaccin.maladies))];
+
+    for (const maladie of virus) {
+      const option = document.createElement("option");
+      option.value = maladie;
+      option.textContent = maladie;
+      selectVirus.appendChild(option);
+    }
+
+    selectVirus.addEventListener("change", () => {
+      selectVaccin.innerHTML =
+        '<option value="">Sélectionner un vaccin</option>';
+      sourceVaccin.textContent = "";
+      champEfficacite.value = "";
+      champEfficacite.readOnly = false;
+      selectVaccin.disabled = true;
+
+      const maladieSelectionnee = selectVirus.value;
+
+      if (maladieSelectionnee === "") {
+        return;
+      }
+
+      const vaccinsCorrespondants = data.filter((vaccin) =>
+        vaccin.maladies.includes(maladieSelectionnee),
+      );
+
+      for (const vaccin of vaccinsCorrespondants) {
+        const option = document.createElement("option");
+        option.value = data.indexOf(vaccin);
+        option.textContent = `${vaccin.nomVaccin} — ${vaccin.efficacite} % (${vaccin.cibleEfficacite})`;
+        selectVaccin.appendChild(option);
+      }
+
+      selectVaccin.disabled = vaccinsCorrespondants.length === 0;
+    });
+
+    selectVaccin.addEventListener("change", () => {
+      if (selectVaccin.value === "") {
+        champEfficacite.value = "";
+        sourceVaccin.textContent = "";
+        champEfficacite.readOnly = false;
+        return;
+      }
+
+      const vaccin = data[Number(selectVaccin.value)];
+      sourceVaccin.textContent =
+        `Source : ClinicalTrials.gov. ` +
+        `Estimation utilisée à titre pédagogique.`;
+      champEfficacite.value = vaccin.efficacite;
+      champEfficacite.readOnly = true;
+    });
+  } catch (error) {
+    sourceVaccin.textContent =
+      "Données vaccinales indisponibles. Utilisez la saisie manuelle.";
+    console.error(error);
+  }
+}
+
+chargerVaccins();

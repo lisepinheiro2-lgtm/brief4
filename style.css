@@ -5,51 +5,253 @@
     color: #193438;
     line-height: 1.5;
 }
-* { box-sizing: border-box; }
-body { margin: 0; }
-main { width: min(1120px, 100% - 2rem); margin: 0 auto; padding: 2rem 0 3rem; }
-a { color: #0c5d58; text-underline-offset: .18em; }
-a:hover { color: #133538; }
-h1, h2, h3 { margin: 0 0 .65rem; line-height: 1.16; }
-h1 { font-size: clamp(2rem, 5vw, 3.2rem); letter-spacing: -.04em; }
-h2 { font-size: 1.3rem; }
-p { margin: 0 0 .85rem; }
-header { margin-bottom: 1.4rem; }
-header p { color: #3e5e62; }
-.page-exercice { max-width: 720px; }
-.page-exercice h1 { margin-top: 1.25rem; }
-.parcours { background: #dcebe7; border-radius: .75rem; padding: 1rem 1.25rem; margin-bottom: 1.15rem; }
-.parcours ol { display: flex; flex-wrap: wrap; gap: .45rem 2rem; margin: .55rem 0 0; padding-left: 1.4rem; }
-.grille { display: grid; grid-template-columns: minmax(16rem, 1fr) minmax(0, 2fr); gap: 1rem; align-items: start; }
-.carte { background: #fff; padding: 1.2rem; border: 1px solid #d5e0df; border-radius: .75rem; }
-.champs { display: grid; grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr)); gap: .7rem; }
-.champs label { font-size: .88rem; font-weight: 600; }
-input, select, button { font: inherit; }
-input, select {
-    display: block; width: 100%; margin-top: .2rem; border: 1px solid #819a9a;
-    border-radius: .4rem; padding: .36rem .5rem; background: white; color: inherit;
+
+* {
+    box-sizing: border-box;
 }
+
+body {
+    margin: 0;
+}
+
+main {
+    width: min(1120px, 100% - 2rem);
+    margin: 0 auto;
+    padding: 2rem 0 3rem;
+}
+
+a {
+    color: #0c5d58;
+    text-underline-offset: .18em;
+}
+
+a:hover {
+    color: #133538;
+}
+
+h1,
+h2,
+h3 {
+    margin: 0 0 .65rem;
+    line-height: 1.16;
+}
+
+h1 {
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    letter-spacing: -.04em;
+}
+
+h2 {
+    font-size: 1.3rem;
+}
+
+p {
+    margin: 0 0 .85rem;
+}
+
+header {
+    margin-bottom: 1.4rem;
+}
+
+header p {
+    color: #3e5e62;
+}
+
+.page-exercice {
+    max-width: 720px;
+}
+
+.page-exercice h1 {
+    margin-top: 1.25rem;
+}
+
+.parcours {
+    background: #dcebe7;
+    border-radius: .75rem;
+    padding: 1rem 1.25rem;
+    margin-bottom: 1.15rem;
+}
+
+.parcours ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .45rem 2rem;
+    margin: .55rem 0 0;
+    padding-left: 1.4rem;
+}
+
+.grille {
+    display: grid;
+    grid-template-columns: minmax(16rem, 1fr) minmax(0, 2fr);
+    gap: 1rem;
+    align-items: start;
+}
+
+.carte {
+    background: #fff;
+    padding: 1.2rem;
+    border: 1px solid #d5e0df;
+    border-radius: .75rem;
+}
+
+.champs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr));
+    gap: .7rem;
+}
+
+.champs label {
+    font-size: .88rem;
+    font-weight: 600;
+}
+
+input,
+select,
 button {
-    border: 1px solid transparent; border-radius: .45rem; padding: .55rem .85rem;
-    background: #0b625a; color: white; font-weight: 650; cursor: pointer;
+    font: inherit;
 }
-button:hover { background: #104840; }
-button:disabled { opacity: .6; cursor: default; }
-:focus-visible { outline: 3px solid #005eaa; outline-offset: 3px; }
-.actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
-.etat { margin: .9rem 0 0; color: #3e5e62; }
+
+input,
+select {
+    display: block;
+    width: 100%;
+    margin-top: .2rem;
+    border: 1px solid #819a9a;
+    border-radius: .4rem;
+    padding: .36rem .5rem;
+    background: white;
+    color: inherit;
+}
+
+button {
+    border: 1px solid transparent;
+    border-radius: .45rem;
+    padding: .55rem .85rem;
+    background: #0b625a;
+    color: white;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #104840;
+}
+
+button:disabled {
+    opacity: .6;
+    cursor: default;
+}
+
+:focus-visible {
+    outline: 3px solid #005eaa;
+    outline-offset: 3px;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem;
+    margin-top: 1rem;
+}
+
+.etat {
+    margin: .9rem 0 0;
+    color: #3e5e62;
+}
+
 .indicateurs {
-    display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
-    gap: .45rem; margin: 0 0 1.3rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+    gap: .45rem;
+    margin: 0 0 1.3rem;
 }
-.indicateurs div { background: #eaf3f1; padding: .55rem .65rem; border-radius: .4rem; }
-.indicateurs dt { font-size: .83rem; color: #3e5e62; }
-.indicateurs dd { margin: .1rem 0 0; font-size: 1.2rem; font-weight: 700; }
-canvas { display: block; width: 100%; height: auto; background: #f7faf9; border-radius: .45rem; }
-.legende { display: flex; flex-wrap: wrap; gap: .35rem 1rem; list-style: none; padding: 0; margin: .6rem 0 0; font-size: .9rem; }
-.legende li::before { content: ""; display: inline-block; width: .9rem; height: .2rem; margin-right: .4rem; vertical-align: middle; background: currentColor; }
-.susceptibles { color: #155eb0; }
-.infectes { color: #a43828; }
-.retires { color: #126a43; }
-.note { margin-top: 1.2rem; color: #3e5e62; font-size: .9rem; }
-@media (max-width: 740px) { .grille { grid-template-columns: minmax(0, 1fr); } }
+
+.indicateurs div {
+    background: #eaf3f1;
+    padding: .55rem .65rem;
+    border-radius: .4rem;
+}
+
+.indicateurs dt {
+    font-size: .83rem;
+    color: #3e5e62;
+}
+
+.indicateurs dd {
+    margin: .1rem 0 0;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #f7faf9;
+    border-radius: .45rem;
+}
+
+.legende {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .35rem 1rem;
+    list-style: none;
+    padding: 0;
+    margin: .6rem 0 0;
+    font-size: .9rem;
+}
+
+.legende li::before {
+    content: "";
+    display: inline-block;
+    width: .9rem;
+    height: .2rem;
+    margin-right: .4rem;
+    vertical-align: middle;
+    background: currentColor;
+}
+
+.susceptibles {
+    color: #155eb0;
+}
+
+.infectes {
+    color: #a43828;
+}
+
+.retires {
+    color: #126a43;
+}
+
+.vaccines {
+    color: #A855F7;
+}
+
+.note {
+    margin-top: 1.2rem;
+    color: #3e5e62;
+    font-size: .9rem;
+}
+
+@media (max-width: 740px) {
+    .grille {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+#source-vaccin {
+    grid-column: 1 / -1;
+    font-size: 0.8rem;
+    line-height: 1.4;
+    margin: 0;
+}
+
+#source-vaccin:empty {
+    display: none;
+}
+
+#virus,
+#vaccin {
+    width: 100%;
+    min-width: 0;
+}
